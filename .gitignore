@@ -1,2 +1,7 @@
 dist/
 dist/
+node_modules/
+dist/
+.env
+.env.local
+public/videos/appu-memories.mp4.mp4
